@@ -52,7 +52,7 @@ Procuro documentar decisões técnicas, separar responsabilidades, testar regras
 
 ### Contato e portfólio
 
--  **Portfólio / site:** [mmsystem.tech/comercial](https://mmsystem.tech/comercial)
+-  **Portfólio / site:** [mmsystem.tech/comercial](https://mmsystem.tech)
 -  **LinkedIn:** [linkedin.com/in/maycon-meneses](https://www.linkedin.com/in/maycon-meneses/)
 -  **GitHub:** [github.com/MayconMeneses](https://github.com/MayconMeneses)
 
