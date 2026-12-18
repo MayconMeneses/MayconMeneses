@@ -34,7 +34,7 @@
     <rect x="850" y="32" width="322" height="410" rx="13" fill="#111a2e" stroke="#263752"/>
     <path d="M850 45a13 13 0 0 1 13-13h296a13 13 0 0 1 13 13v29H850z" fill="#17233b"/>
     <circle cx="872" cy="53" r="4" fill="#fb7185"/><circle cx="887" cy="53" r="4" fill="#fbbf24"/><circle cx="902" cy="53" r="4" fill="#4ade80"/>
-    <text x="1011" y="57" fill="#91a4c2" font-family="monospace" font-size="10" font-weight="700" text-anchor="middle">BUILD PIPELINE</text>
+    <text x="1011" y="57" fill="#91a4c2" font-family="monospace" font-size="10" font-weight="700" text-anchor="middle">FLUXO DE DESENVOLVIMENTO</text>
 
     <path d="M888 127V357" stroke="#263752" stroke-width="2" stroke-dasharray="4 6"/>
     <circle cx="888" cy="125" r="17" fill="#38bdf8" fill-opacity=".14" stroke="#38bdf8"/>
