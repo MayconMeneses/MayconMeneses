@@ -10,6 +10,10 @@
 
 <img src="profile/title-sobre.svg" width="100%" alt="Sobre" />
 
+<p align="center">
+  <img src="profile/about.svg" width="100%" alt="Apresentação visual de Maycon Meneses: desenvolvimento Full Stack, experiência no setor público e coordenação de 15 profissionais." />
+</p>
+
 Sou **Desenvolvedor Full Stack Júnior** e estudante de Análise e Desenvolvimento de Sistemas. Desenvolvo sistemas de gestão, aplicações web e desktop, APIs e ferramentas orientadas a dados, participando de etapas como modelagem, regras de negócio, implementação, testes e automação.
 
 Minha experiência profissional também traz uma perspectiva complementar à tecnologia. Atuo no setor público desde 2016: trabalhei como Agente de Combate às Endemias até 2026 e, em 2026, passei a Supervisor do Setor de Endemias de Croatá, coordenando **15 profissionais**, organizando áreas e campanhas e acompanhando dados de campo. Essa trajetória fortalece minha visão de processos, análise de dados e liderança.
@@ -17,6 +21,17 @@ Minha experiência profissional também traz uma perspectiva complementar à tec
 <img src="profile/title-projetos.svg" width="100%" alt="Projetos em destaque" />
 
 Estes são os projetos que melhor representam minha experiência prática em desenvolvimento. Os status indicam a situação atual de cada iniciativa.
+
+<div align="center">
+
+<a href="https://github.com/MayconMeneses/Comandiva"><img src="profile/projects/comandiva.svg" width="49%" alt="Comandiva — SaaS para restaurantes, publicado" /></a>
+<a href="https://github.com/MayconMeneses/Dashboard"><img src="profile/projects/dashboard.svg" width="49%" alt="Dashboard Universal — aplicação desktop publicada para Windows" /></a>
+<a href="https://github.com/MayconMeneses/TecnoCel"><img src="profile/projects/tecnocel.svg" width="49%" alt="TecnoCel — sistema de gestão em homologação" /></a>
+<a href="https://github.com/MayconMeneses/Jarvis"><img src="profile/projects/jarvis.svg" width="49%" alt="JARVIS — assistente pessoal com IA" /></a>
+<a href="https://github.com/MayconMeneses/SolarClub"><img src="profile/projects/solarclub.svg" width="49%" alt="SolarClub — SaaS em desenvolvimento" /></a>
+<a href="https://github.com/MayconMeneses/Delivery"><img src="profile/projects/delivery.svg" width="49%" alt="Delivery — plataforma de entregas em desenvolvimento" /></a>
+
+</div>
 
 ### 01 · [Comandiva](https://github.com/MayconMeneses/Comandiva)
 
@@ -93,6 +108,10 @@ Plataforma multiempresa para estabelecimentos gerenciarem pedidos, entregadores 
 
 As tecnologias abaixo aparecem nos projetos publicados, em homologação ou em desenvolvimento. A seleção indica experiência prática em projetos próprios, não o mesmo nível de profundidade em todas elas.
 
+<p align="center">
+  <img src="profile/stack.svg" width="100%" alt="Painel visual de tecnologias com logotipos de TypeScript, JavaScript, Node.js, React, Fastify, Express, SQL, PostgreSQL, SQLite, Docker, Go, Vue, Python, PHP, Laravel, Electron, Chart.js, Leaflet, Playwright e Vitest." />
+</p>
+
 - **Frontend:** TypeScript, JavaScript, React, Vue 3, Vite, HTML e CSS.
 - **Backend e APIs:** Node.js, Go, PHP, Laravel, Fastify, Express e tRPC.
 - **Dados:** PostgreSQL, MySQL/MariaDB, SQLite, PostGIS, Drizzle ORM e SQLC.
@@ -117,6 +136,10 @@ As tecnologias abaixo aparecem nos projetos publicados, em homologação ou em d
 
 <img src="profile/title-formacao.svg" width="100%" alt="Experiência e formação" />
 
+<p align="center">
+  <img src="profile/formation.svg" width="100%" alt="Painel visual de formação: Análise e Desenvolvimento de Sistemas em andamento, Técnico em Informática concluído e inglês básico em evolução." />
+</p>
+
 **Experiência profissional**
 
 - **Prefeitura Municipal de Croatá:** atuação no setor público desde 2016; Agente de Combate às Endemias até 2026 e Supervisor do Setor de Endemias a partir de 2026, com coordenação de 15 profissionais.
@@ -134,16 +157,11 @@ As tecnologias abaixo aparecem nos projetos publicados, em homologação ou em d
   <img src="profile/activity-pipeline.svg" width="100%" alt="Automação do perfil com Python 3.12 e GitHub Actions; geração de SVGs após atualizações e diariamente." />
 </p>
 
-<details>
-<summary><strong>Ver estatísticas e contribuições do GitHub</strong></summary>
-
 <p align="center">
   <img src="profile/stats.svg" width="100%" alt="Resumo de contribuições, commits, pull requests e repositórios." />
-  <img src="profile/languages.svg" width="100%" alt="Distribuição das linguagens nos repositórios." />
+  <img src="profile/languages.svg" width="100%" alt="Distribuição das linguagens nos repositórios com logotipos." />
   <img src="profile/contributions-3d.svg" width="100%" alt="Calendário tridimensional de contribuições." />
 </p>
-
-</details>
 
 <img src="profile/title-contato.svg" width="100%" alt="Contato profissional" />
 
