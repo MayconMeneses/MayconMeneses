@@ -499,6 +499,110 @@ def technology_card():
             parts.append(text(x + 79, y + 68, name, 11, TEXT, 600, "middle"))
     return svg(w, h, "".join(parts), "Tecnologias usadas nos projetos")
 
+def ai_panel():
+    """Painel visual de IA generativa, integrações e ML aplicado."""
+    w, h = 1200, 650
+    parts = [
+        f"""<defs>
+          <linearGradient id="ai-accent" x1="0" x2="1">
+            <stop offset="0" stop-color="{PURPLE}"/><stop offset="1" stop-color="{BLUE}"/>
+          </linearGradient>
+          <pattern id="ai-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+            <path d="M24 0H0V24" fill="none" stroke="{BLUE}" stroke-opacity=".05"/>
+          </pattern>
+          <radialGradient id="ai-glow">
+            <stop stop-color="{PURPLE}" stop-opacity=".16"/><stop offset="1" stop-color="{PURPLE}" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <rect width="{w}" height="{h}" rx="16" fill="{BG}"/>
+        <rect width="{w}" height="{h}" rx="16" fill="url(#ai-grid)"/>
+        <ellipse cx="210" cy="35" rx="510" ry="250" fill="url(#ai-glow)"/>
+        <rect x=".5" y=".5" width="{w-1}" height="{h-1}" rx="16" fill="none" stroke="{BORDER}"/>""",
+        text(28, 40, "IA GENERATIVA / ENGENHARIA DE IA", 11, BLUE, 700, family="monospace"),
+        text(28, 82, "IA como ferramenta de engenharia.", 29, TEXT, 700),
+        text(28, 110, "Uso IA no fluxo de desenvolvimento e também integro modelos em aplicações próprias.", 15, MUTED),
+    ]
+
+    def chip(x, y, label, color):
+        width = max(68, len(label) * 6.4 + 20)
+        markup = (
+            f'<rect x="{x}" y="{y}" width="{width:.0f}" height="23" rx="11.5" '
+            f'fill="{color}" fill-opacity=".10" stroke="{color}" stroke-opacity=".42"/>'
+            + text(x + width / 2, y + 15.5, label, 9, color, 700, "middle", "monospace")
+        )
+        return markup, width
+
+    # Desenvolvimento assistido por IA.
+    parts.extend([
+        f'<rect x="28" y="132" width="1144" height="140" rx="13" fill="{PANEL}" stroke="{BORDER}"/>',
+        f'<rect x="28" y="145" width="4" height="112" rx="2" fill="url(#ai-accent)"/>',
+        text(54, 166, "NO CICLO DE DESENVOLVIMENTO", 11, PURPLE, 700, family="monospace"),
+        text(54, 198, "Utilizo ChatGPT e Claude Code para apoiar requisitos, planejamento técnico e exploração de soluções,", 15, TEXT, 500),
+        text(54, 222, "implementação assistida, depuração, refatoração, testes e documentação.", 15, TEXT, 500),
+        text(54, 252, "Reviso e valido as sugestões antes de incorporá-las ao código.", 13, GREEN, 600),
+        f'<line x1="900" y1="151" x2="900" y2="253" stroke="{BORDER}"/>',
+        text(930, 173, "FERRAMENTAS DE APOIO", 10, MUTED, 700, family="monospace"),
+    ])
+    x = 930
+    for label, color in [("CHATGPT", GREEN), ("CLAUDE CODE", PURPLE)]:
+        markup, width = chip(x, 188, label, color)
+        parts.append(markup)
+        x += width + 9
+    parts.append(text(930, 237, "Análise · implementação · revisão", 11, MUTED))
+
+    # Aplicações reais em projetos próprios.
+    parts.extend([
+        f'<rect x="28" y="292" width="560" height="190" rx="13" fill="{PANEL}" stroke="{BORDER}"/>',
+        f'<rect x="28" y="305" width="4" height="164" rx="2" fill="{PURPLE}"/>',
+        text(52, 323, "ASSISTENTE PESSOAL / IA MULTIMODEL", 10, PURPLE, 700, family="monospace"),
+        text(52, 357, "JARVIS", 24, TEXT, 700),
+        text(52, 386, "Orquestra provedores de LLMs, disponibiliza ferramentas via MCP e recupera", 13, MUTED),
+        text(52, 407, "contexto com RAG e embeddings; também executa modelos locais e Whisper.", 13, MUTED),
+        f'<rect x="612" y="292" width="560" height="190" rx="13" fill="{PANEL}" stroke="{BORDER}"/>',
+        f'<rect x="612" y="305" width="4" height="164" rx="2" fill="{BLUE}"/>',
+        text(636, 323, "ASSISTENTE OPERACIONAL / PRODUTO", 10, BLUE, 700, family="monospace"),
+        text(636, 357, "Comandiva", 24, TEXT, 700),
+        text(636, 386, "Integra a API da Anthropic ao Painel Master para responder perguntas", 13, MUTED),
+        text(636, 407, "sobre dados selecionados da plataforma, em modo somente leitura.", 13, MUTED),
+    ])
+
+    x = 52
+    for label, color in [
+        ("LLMs", PURPLE), ("MCP", BLUE), ("RAG", GREEN),
+        ("EMBEDDINGS", PURPLE), ("WHISPER", BLUE), ("LLAMA.CPP", GREEN),
+    ]:
+        markup, width = chip(x, 444, label, color)
+        parts.append(markup)
+        x += width + 6
+
+    x = 636
+    for label, color in [
+        ("ANTHROPIC API", BLUE), ("SOMENTE LEITURA", GREEN), ("DADOS OPERACIONAIS", PURPLE),
+    ]:
+        markup, width = chip(x, 444, label, color)
+        parts.append(markup)
+        x += width + 7
+
+    # Machine Learning aplicado, sem alegar treinamento próprio.
+    parts.extend([
+        f'<rect x="28" y="500" width="1144" height="126" rx="13" fill="{PANEL}" stroke="{BORDER}"/>',
+        text(52, 530, "MACHINE LEARNING APLICADO", 11, ORANGE, 700, family="monospace"),
+        f'<line x1="390" y1="544" x2="390" y2="610" stroke="{BORDER}"/>',
+        f'<line x1="760" y1="544" x2="760" y2="610" stroke="{BORDER}"/>',
+        text(52, 566, "MINILM", 14, BLUE, 700, family="monospace"),
+        text(52, 590, "Embeddings multilíngues e similaridade semântica.", 12, TEXT),
+        text(418, 566, "WHISPER", 14, PURPLE, 700, family="monospace"),
+        text(418, 590, "Reconhecimento de fala e transcrição local.", 12, TEXT),
+        text(790, 562, "MODELOS PRÉ-TREINADOS", 10, ORANGE, 700, family="monospace"),
+        text(790, 584, "Integração, inferência e avaliação; foco em aplicações,", 11, MUTED),
+        text(790, 603, "não em treinamento de modelos próprios.", 11, MUTED),
+    ])
+
+    save("ai.svg", svg(
+        w, h, "".join(parts),
+        "IA aplicada ao desenvolvimento — LLMs, MCP, RAG e Machine Learning"
+    ))
+
 def contributions_3d(data):
     w, h = 880, 285
     parts = [f'<rect x=".5" y=".5" width="{w-1}" height="{h-1}" rx="12" fill="{PANEL}" stroke="{BORDER}"/>']
@@ -551,6 +655,7 @@ def main():
     save("stats.svg", stats_card(data))
     save("languages.svg", languages_card(data))
     save("stack.svg", technology_card())
+    ai_panel()
     save("contributions-3d.svg", contributions_3d(data))
     print("Arquivos do perfil gerados.")
 

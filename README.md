@@ -36,16 +36,9 @@
 
 <img src="profile/title-ia.svg" width="100%" alt="IA aplicada ao desenvolvimento" />
 
-Utilizo **IA generativa e modelos de linguagem de grande porte (LLMs)** como apoio em diferentes etapas do desenvolvimento: análise de requisitos, planejamento técnico, exploração de soluções, implementação assistida, depuração, refatoração, testes e documentação. Uso ferramentas como **ChatGPT** e **Claude Code**, revisando e validando as sugestões antes de incorporá-las ao código.
-
-Também desenvolvo integrações com IA em projetos próprios:
-
-- **[JARVIS](https://github.com/MayconMeneses/Jarvis)** — assistente pessoal com roteamento entre provedores de LLMs, servidor MCP, RAG, embeddings semânticos, inferência local e transcrição de voz com Whisper.
-- **[Comandiva](https://github.com/MayconMeneses/Comandiva)** — assistente operacional integrado à API da Anthropic, com acesso somente leitura a dados selecionados da plataforma.
-
-**Machine Learning aplicado:** utilizo modelos pré-treinados para embeddings multilíngues (MiniLM) e reconhecimento de fala (Whisper), com foco em integração, inferência e avaliação — não em treinamento de modelos próprios.
-
-<sub>Conceitos e ferramentas: IA generativa · LLMs · Claude Code · MCP · RAG · Embeddings · Inferência local · Speech-to-Text</sub>
+<p align="center">
+  <img src="profile/ai.svg" width="100%" alt="Painel de IA aplicada: ChatGPT e Claude Code no desenvolvimento assistido; JARVIS com LLMs, MCP, RAG, embeddings, modelos locais e Whisper; Comandiva com assistente da Anthropic em modo somente leitura; Machine Learning aplicado com MiniLM e Whisper." />
+</p>
 
 <img src="profile/title-formacao.svg" width="100%" alt="Formação" />
 
