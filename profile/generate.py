@@ -76,7 +76,7 @@ def header():
     <circle cx="52" cy="48" r="5" fill="{GREEN}">
       <animate attributeName="opacity" values="1;.25;1" dur="2s" repeatCount="indefinite"/>
     </circle>
-    {text(68, 53, "~/maycon  ·  github profile", 13, MUTED, 500, family="monospace")}
+    {text(68, 53, "~/maycon  ·  perfil profissional", 13, MUTED, 500, family="monospace")}
     {text(58, 145, "Maycon Meneses", 66, TEXT, 800)}
     <rect x="60" y="164" width="180" height="4" rx="2" fill="url(#accent)"/>
     {text(60, 205, "DESENVOLVEDOR FULL STACK JÚNIOR", 18, BLUE, 700, family="monospace")}
@@ -151,7 +151,7 @@ def about():
     <rect x="850" y="32" width="322" height="410" rx="13" fill="{PANEL}" stroke="{BORDER}"/>
     <path d="M850 45a13 13 0 0 1 13-13h296a13 13 0 0 1 13 13v29H850z" fill="{PANEL_2}"/>
     <circle cx="872" cy="53" r="4" fill="#fb7185"/><circle cx="887" cy="53" r="4" fill="#fbbf24"/><circle cx="902" cy="53" r="4" fill="{GREEN}"/>
-    {text(1011, 57, "BUILD PIPELINE", 10, MUTED, 700, "middle", "monospace")}
+    {text(1011, 57, "FLUXO DE DESENVOLVIMENTO", 10, MUTED, 700, "middle", "monospace")}
 
     <path d="M888 127V357" stroke="{BORDER}" stroke-width="2" stroke-dasharray="4 6"/>
     <circle cx="888" cy="125" r="17" fill="{BLUE}" fill-opacity=".14" stroke="{BLUE}"/>
@@ -218,10 +218,10 @@ PROJECTS = [
      ["Go", "Vue 3", "PostgreSQL"], "EM DESENVOLVIMENTO", PURPLE),
     ("agropulso", "AgroPulso", "PWA · Campo",
      "Caderno digital para registros de safras, atividades, despesas e colheitas, inclusive offline.",
-     ["PWA", "TypeScript", "SQLite"], "DEMO", GREEN),
+     ["PWA", "TypeScript", "SQLite"], "DEMONSTRAÇÃO", GREEN),
     ("reparo360", "Reparo360", "Gestão · Assistência técnica",
      "Ordens de serviço, orçamentos, acompanhamento por QR Code e controle multiempresa.",
-     ["React", "Fastify", "PostgreSQL"], "EM DESENVOLVIMENTO", ORANGE),
+     ["React", "Fastify", "PostgreSQL"], "VALIDAÇÃO TÉCNICA", ORANGE),
     ("clinica-one", "Clínica One", "Sistema · Clínicas",
      "Projeto demonstrativo para gestão clínica, com permissões, auditoria e isolamento entre empresas.",
      ["React", "Fastify", "PostgreSQL"], "DEMONSTRAÇÃO", PURPLE),
@@ -640,7 +640,7 @@ def main():
     section("projetos", "02", "Projetos")
     section("stack", "03", "Tecnologias")
     section("ia", "04", "IA aplicada")
-    section("formacao", "05", "Formação")
+    section("formacao", "05", "Experiência e formação")
     section("atividade", "06", "Atividade")
     section("contato", "07", "Contato")
     about()
