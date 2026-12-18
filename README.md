@@ -33,6 +33,8 @@ Minha trajetória profissional anterior foi em outra área, com trabalho de camp
 
 </div>
 
+<sub>Reparo360 ainda está em validação técnica. AgroPulso está disponível para demonstração, mas a validação em campo segue pendente. Clínica One é um projeto demonstrativo e não deve receber dados reais de pacientes.</sub>
+
 <img src="profile/title-stack.svg" width="100%" alt="Tecnologias" />
 
 **No dia a dia dos projetos**
