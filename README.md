@@ -8,15 +8,15 @@
 
 </div>
 
-## Sobre
+<img src="profile/title-sobre.svg" width="100%" alt="Sobre" />
 
 Sou desenvolvedor Full Stack Júnior e estudante de Análise e Desenvolvimento de Sistemas. Tenho construído sistemas de gestão, aplicações web, APIs e ferramentas para trabalhar com dados.
 
 Gosto de entender primeiro o processo que precisa ser resolvido. Depois vou montando as partes: banco de dados, backend, interface e testes. A maior parte da minha experiência em desenvolvimento vem dos projetos que planejo, implemento e mantenho.
 
-Minha trajetória profissional anterior foi em outra área, com trabalho de campo, organização de equipes e análise de dados. Isso me ajuda a olhar para o problema além do código.
+Minha trajetória profissional anterior foi em outra área, com trabalho de campo, organização de equipes e análise de dados. Isso me ajuda a entender como as pessoas usam um sistema no dia a dia.
 
-## Projetos
+<img src="profile/title-projetos.svg" width="100%" alt="Projetos" />
 
 <div align="center">
 
@@ -31,7 +31,7 @@ Minha trajetória profissional anterior foi em outra área, com trabalho de camp
 
 </div>
 
-## Tecnologias
+<img src="profile/title-stack.svg" width="100%" alt="Tecnologias" />
 
 **No dia a dia dos projetos**
 
@@ -41,13 +41,15 @@ Minha trajetória profissional anterior foi em outra área, com trabalho de camp
 
 <code>Go</code> <code>Vue 3</code> <code>Python</code> <code>PHP</code> <code>Laravel</code> <code>Electron</code> <code>Chart.js</code> <code>Leaflet</code> <code>Playwright</code> <code>Vitest</code>
 
+<img src="profile/title-contato.svg" width="100%" alt="Formação e contato" />
+
 ## Formação
 
 - Análise e Desenvolvimento de Sistemas — UniFatecie (em andamento)
 - Técnico em Informática — concluído
 - Inglês — B1
 
-## Atividade no GitHub
+<img src="profile/title-atividade.svg" width="100%" alt="Atividade no GitHub" />
 
 As imagens abaixo são geradas por um script Python neste repositório. O GitHub Actions atualiza os arquivos diariamente.
 
@@ -59,7 +61,7 @@ As imagens abaixo são geradas por um script Python neste repositório. O GitHub
 
 </div>
 
-## Contato
+<img src="profile/title-contato.svg" width="100%" alt="Contato" />
 
 Estou buscando uma oportunidade júnior em desenvolvimento Backend ou Full Stack.
 
