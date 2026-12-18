@@ -1,4 +1,5 @@
 name: Atualizar perfil
+run-name: Atualizando perfil de ${{ github.repository_owner }}
 
 on:
   push:
