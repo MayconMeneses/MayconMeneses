@@ -16,6 +16,8 @@ Gosto de entender primeiro o processo que precisa ser resolvido. Depois vou mont
 
 Minha trajetória profissional anterior foi em outra área, com trabalho de campo, organização de equipes e análise de dados. Isso me ajuda a entender como as pessoas usam um sistema no dia a dia.
 
+<p align="center"><img src="profile/about.svg" width="100%" alt="Resumo sobre minha formação e foco de trabalho" /></p>
+
 <img src="profile/title-projetos.svg" width="100%" alt="Projetos" />
 
 <div align="center">
@@ -41,7 +43,7 @@ Minha trajetória profissional anterior foi em outra área, com trabalho de camp
 
 <code>Go</code> <code>Vue 3</code> <code>Python</code> <code>PHP</code> <code>Laravel</code> <code>Electron</code> <code>Chart.js</code> <code>Leaflet</code> <code>Playwright</code> <code>Vitest</code>
 
-<img src="profile/title-contato.svg" width="100%" alt="Formação e contato" />
+<img src="profile/title-formacao.svg" width="100%" alt="Formação" />
 
 ## Formação
 
