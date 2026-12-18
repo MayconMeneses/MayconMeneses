@@ -12,7 +12,7 @@
 
 Sou desenvolvedor Full Stack Júnior e estudante de Análise e Desenvolvimento de Sistemas. Tenho construído sistemas de gestão, aplicações web, APIs e ferramentas para trabalhar com dados.
 
-Gosto de entender primeiro o processo que precisa ser resolvido. Depois vou montando as partes: banco de dados, backend, interface e testes. A maior parte da minha experiência em desenvolvimento vem dos projetos que planejo, implemento e mantenho.
+Gosto de entender primeiro o processo que precisa ser resolvido. Depois vou montando as partes: banco de dados, backend, interface e testes. Minha experiência com desenvolvimento vem principalmente dos projetos que planejo, implemento e mantenho.
 
 Minha trajetória profissional anterior foi em outra área, com trabalho de campo, organização de equipes e análise de dados. Isso me ajuda a entender como as pessoas usam um sistema no dia a dia.
 
@@ -45,7 +45,6 @@ Minha trajetória profissional anterior foi em outra área, com trabalho de camp
 
 <img src="profile/title-formacao.svg" width="100%" alt="Formação" />
 
-## Formação
 
 - Análise e Desenvolvimento de Sistemas — UniFatecie (em andamento)
 - Técnico em Informática — concluído
@@ -53,7 +52,7 @@ Minha trajetória profissional anterior foi em outra área, com trabalho de camp
 
 <img src="profile/title-atividade.svg" width="100%" alt="Atividade no GitHub" />
 
-As imagens abaixo são geradas por um script Python neste repositório. O GitHub Actions atualiza os arquivos diariamente.
+Os cards e gráficos são gerados por Python. O GitHub Actions cuida da atualização diária.
 
 <div align="center">
 
