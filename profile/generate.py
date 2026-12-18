@@ -350,7 +350,8 @@ def main():
     section("projetos", "02", "Projetos")
     section("stack", "03", "Tecnologias")
     section("atividade", "04", "Atividade")
-    section("contato", "05", "Contato")
+    section("formacao", "05", "Formação")
+    section("contato", "06", "Contato")
     about()
     for project in PROJECTS:
         project_card(*project)
