@@ -19,8 +19,8 @@
 <a href="https://github.com/MayconMeneses/TecnoCel"><img src="profile/projects/tecnocel.svg" width="49%" alt="TecnoCel — sistema multiempresa para assistência técnica." /></a>
 <a href="https://github.com/MayconMeneses/Jarvis"><img src="profile/projects/jarvis.svg" width="49%" alt="JARVIS — assistente pessoal com IA, MCP, RAG e voz." /></a>
 <a href="https://github.com/MayconMeneses/SolarClub"><img src="profile/projects/solarclub.svg" width="49%" alt="SolarClub — SaaS para integradoras solares." /></a>
-<a href="https://github.com/MayconMeneses/Delivery"><img src="profile/projects/delivery.svg" width="49%" alt="Delivery — sistema de pedidos, entregadores e rotas." /></a>
 <a href="https://github.com/MayconMeneses/AgroPulso"><img src="profile/projects/agropulso.svg" width="49%" alt="AgroPulso — PWA de caderno digital de campo offline." /></a>
+<a href="https://github.com/MayconMeneses/Delivery"><img src="profile/projects/delivery.svg" width="49%" alt="Delivery — sistema de pedidos, entregadores e rotas." /></a>
 <a href="https://github.com/MayconMeneses/Reparo360"><img src="profile/projects/reparo360.svg" width="49%" alt="Reparo360 — gestão multiempresa de assistência técnica." /></a>
 <a href="https://github.com/MayconMeneses/Sistema-de-Clinica"><img src="profile/projects/clinica-one.svg" width="49%" alt="Clínica One — projeto demonstrativo de gestão clínica." /></a>
 <a href="https://github.com/MayconMeneses/Nebulance"><img src="profile/projects/nebulance.svg" width="49%" alt="Nebulance — protótipo de jogo em Godot." /></a>
