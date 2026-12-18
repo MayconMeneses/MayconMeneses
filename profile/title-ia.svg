@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="48" viewBox="0 0 880 48" role="img"><title>IA aplicada</title>
+    <rect x=".5" y=".5" width="879" height="47" rx="9" fill="#111a2e" stroke="#263752"/>
+    <rect x="0" y="10" width="4" height="28" rx="2" fill="#8b7cff"/>
+    <text x="22" y="30" fill="#8b7cff" font-family="monospace" font-size="12" font-weight="700" text-anchor="start">04</text>
+    <text x="66" y="30" fill="#4ade80" font-family="monospace" font-size="14" font-weight="700" text-anchor="start">$</text>
+    <text x="86" y="30" fill="#e7eefb" font-family="monospace" font-size="14" font-weight="700" text-anchor="start">IA aplicada</text>
+    <text x="856" y="30" fill="#91a4c2" font-family="monospace" font-size="10" font-weight="500" text-anchor="end">IA</text>
+    </svg>
