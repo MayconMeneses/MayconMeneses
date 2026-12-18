@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="230" viewBox="0 0 880 230" role="img"><title>Sobre Maycon</title>
+    <rect x=".5" y=".5" width="879" height="229" rx="12" fill="#111a2e" stroke="#263752"/>
+    <text x="28" y="46" fill="#e7eefb" font-family="Arial, sans-serif" font-size="18" font-weight="600" text-anchor="start">Gosto de pegar um problema real e construir a solução por partes:</text>
+    <text x="28" y="75" fill="#e7eefb" font-family="Arial, sans-serif" font-size="18" font-weight="600" text-anchor="start">modelagem dos dados, API, interface e testes.</text>
+    <line x1="28" y1="101" x2="852" y2="101" stroke="#263752"/>
+    <circle cx="36" cy="132" r="4" fill="#38bdf8"/>
+    <text x="54" y="137" fill="#38bdf8" font-family="monospace" font-size="11" font-weight="700" text-anchor="start">FORMAÇÃO</text>
+    <text x="190" y="137" fill="#e7eefb" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start">Análise e Desenvolvimento de Sistemas · UniFatecie</text>
+    <circle cx="36" cy="166" r="4" fill="#8b7cff"/>
+    <text x="54" y="171" fill="#8b7cff" font-family="monospace" font-size="11" font-weight="700" text-anchor="start">FOCO</text>
+    <text x="190" y="171" fill="#e7eefb" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start">Backend, aplicações web e bancos relacionais</text>
+    <circle cx="36" cy="200" r="4" fill="#4ade80"/>
+    <text x="54" y="205" fill="#4ade80" font-family="monospace" font-size="11" font-weight="700" text-anchor="start">BUSCANDO</text>
+    <text x="190" y="205" fill="#e7eefb" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start">Oportunidade Júnior em desenvolvimento</text>
+    </svg>
