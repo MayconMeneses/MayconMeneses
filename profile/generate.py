@@ -143,10 +143,10 @@ def about():
     {text(28, 258, "planejo, implemento e mantenho soluções do banco de dados à", 16, TEXT, 500)}
     {text(28, 281, "interface, com atenção a regras de negócio, segurança e testes.", 16, TEXT, 500)}
     <line x1="28" y1="326" x2="820" y2="326" stroke="{BORDER}" stroke-opacity=".7"/>
-    {text(28, 357, "Desde 2016, atuo no setor público. Hoje sou Supervisor do Setor", 16, TEXT, 500)}
-    {text(28, 380, "de Endemias em Croatá e coordeno uma equipe de 15 profissionais,", 16, GREEN, 700)}
-    {text(28, 403, "organizando áreas e campanhas e analisando dados de campo.", 16, TEXT, 500)}
-    {text(28, 426, "Essa vivência fortalece minha visão de processos e pessoas.", 16, MUTED, 500)}
+    {text(28, 357, "FOCO EM ENGENHARIA DE SOFTWARE", 11, BLUE, 700, family="monospace")}
+    {text(28, 380, "Sistemas de gestão · aplicações web e desktop · APIs", 15, TEXT, 500)}
+    {text(28, 403, "Dados · regras de negócio · segurança · testes e automação", 14, GREEN, 600)}
+    {text(28, 426, "Da modelagem à manutenção de soluções próprias.", 14, MUTED, 500)}
 
     <rect x="850" y="32" width="322" height="410" rx="13" fill="{PANEL}" stroke="{BORDER}"/>
     <path d="M850 45a13 13 0 0 1 13-13h296a13 13 0 0 1 13 13v29H850z" fill="{PANEL_2}"/>
@@ -179,63 +179,72 @@ def about():
     save("about.svg", svg(w, h, body, "Sobre Maycon Meneses — desenvolvimento Full Stack e coordenação operacional"))
 
 def project_card(slug, title, category, description, stack, status, color):
-    w, h = 430, 190
-    status_width = max(92, len(status) * 7 + 24)
-    lines = wrap(description, 49)[:3]
+    w, h = 430, 230
+    status_width = max(92, min(154, len(status) * 6.4 + 20))
+    lines = wrap(description, 56)[:4]
     pieces = [
-        f'<rect x=".5" y=".5" width="{w-1}" height="{h-1}" rx="12" fill="{PANEL}" stroke="{BORDER}"/>',
-        f'<rect x="1" y="1" width="4" height="{h-2}" rx="2" fill="{color}"/>',
-        text(22, 28, category.upper(), 10, color, 700, family="monospace"),
-        text(22, 61, title, 23, TEXT, 700),
-        f'<rect x="{w-status_width-18}" y="15" width="{status_width}" height="22" rx="11" fill="{color}" fill-opacity=".12" stroke="{color}" stroke-opacity=".45"/>',
-        text(w-status_width/2-18, 30, status, 9, color, 700, "middle", "monospace"),
+        f'<defs><linearGradient id="card-accent" x1="0" x2="1"><stop offset="0" stop-color="{color}"/><stop offset="1" stop-color="{BLUE}"/></linearGradient><pattern id="card-grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="{BLUE}" stroke-opacity=".035"/></pattern></defs>',
+        f'<rect width="{w}" height="{h}" rx="12" fill="{PANEL}"/>',
+        f'<rect width="{w}" height="{h}" rx="12" fill="url(#card-grid)"/>',
+        f'<rect x=".5" y=".5" width="{w-1}" height="{h-1}" rx="12" fill="none" stroke="{BORDER}"/>',
+        f'<rect x="1" y="1" width="4" height="{h-2}" rx="2" fill="url(#card-accent)"/>',
+        text(22, 27, category.upper(), 9.5, color, 700, family="monospace"),
+        text(22, 59, title, 22, TEXT, 700),
+        f'<rect x="{w-status_width-18:.1f}" y="14" width="{status_width:.1f}" height="22" rx="11" fill="{color}" fill-opacity=".12" stroke="{color}" stroke-opacity=".45"/>',
+        text(w-status_width/2-18, 29, status, 8.5, color, 700, "middle", "monospace"),
     ]
     for index, line in enumerate(lines):
-        pieces.append(text(22, 93 + index * 20, line, 13, MUTED, 400))
-    # Chips compactos, sem deixar a linha ultrapassar a largura do card.
-    x = 22
+        pieces.append(text(22, 88 + index * 15.5, line, 11.5, MUTED, 400))
+    pieces.append(f'<line x1="22" y1="151" x2="{w-18}" y2="151" stroke="{BORDER}"/>')
+    pieces.append(text(22, 167, "STACK / ENGENHARIA", 8.5, BLUE, 700, family="monospace"))
+    x, chip_y = 22, 175
     for item in stack:
-        chip_w = len(item) * 6.3 + 20
-        if x + chip_w > w - 18:
+        chip_width = min(112, max(44, len(item) * 5.7 + 18))
+        if x + chip_width > w - 18:
+            x, chip_y = 22, chip_y + 25
+        if chip_y > 201:
             break
-        pieces.append(f'<rect x="{x}" y="153" width="{chip_w:.0f}" height="22" rx="11" fill="{color}" fill-opacity=".09" stroke="{color}" stroke-opacity=".28"/>')
-        pieces.append(text(x + chip_w/2, 168, item, 10, color, 600, "middle", "monospace"))
-        x += chip_w + 7
+        pieces.append(
+            f'<rect x="{x:.1f}" y="{chip_y}" width="{chip_width:.1f}" height="20" rx="10" '
+            f'fill="{color}" fill-opacity=".09" stroke="{color}" stroke-opacity=".30"/>'
+        )
+        pieces.append(text(x + chip_width/2, chip_y + 13.7, item, 8.5, color, 600, "middle", "monospace"))
+        x += chip_width + 6
     save(f"projects/{slug}.svg", svg(w, h, "".join(pieces), f"{title} — {description}"))
 
 PROJECTS = [
     ("comandiva", "Comandiva", "SaaS · Restaurantes",
-     "Cardápio digital, pedidos, painel de operação, fila da cozinha e mesas com QR Code.",
-     ["React", "TypeScript", "Node.js"], "PUBLICADO", GREEN),
+     "Gestão de restaurantes com cardápio digital, mesas por QR Code, pedidos, fluxo de cozinha, painel operacional e pagamentos Pix/cartão.",
+     ["React", "TypeScript", "Node.js", "Express", "tRPC", "Drizzle", "MySQL", "Docker"], "PUBLICADO", GREEN),
     ("dashboard", "Dashboard Universal", "Desktop · Dados",
-     "Importa planilhas e arquivos geográficos e transforma os dados em gráficos, mapas e relatórios.",
-     ["React", "Electron", "SQLite"], "PUBLICADO", BLUE),
+     "Importa planilhas e dados geográficos; gera gráficos, mapas, PDFs e painéis HTML compartilháveis. Mais de 140 testes automatizados, tipagem, lint e CI.",
+     ["React", "TypeScript", "Vite", "Fastify", "SQLite", "Chart.js", "Leaflet", "Electron", "Vitest"], "PUBLICADO", BLUE),
     ("tecnocel", "TecnoCel", "SaaS · Assistência técnica",
-     "Gestão multiempresa para lojas de celulares, com OS, orçamentos, financeiro e garantias.",
-     ["Laravel", "PHP", "PostgreSQL"], "HOMOLOGAÇÃO", ORANGE),
+     "Gestão multiempresa para lojas de celulares: clientes, aparelhos, ordens de serviço, orçamentos, financeiro e garantias. Em homologação.",
+     ["PHP 8.5", "Laravel 13", "PostgreSQL 18", "Node 24", "Docker", "Pest", "Larastan", "Pint"], "HOMOLOGAÇÃO", ORANGE),
+    ("jarvis", "JARVIS", "Desktop · Assistente IA",
+     "Assistente pessoal para Windows com roteamento de LLMs, servidor MCP próprio, memória RAG, embeddings, modelos locais e voz com Whisper. Ações sensíveis exigem aprovação humana.",
+     ["Python", "SQLite", "LLMs", "MCP", "RAG", "Embeddings", "llama.cpp", "Whisper"], "PROJETO PESSOAL", PINK),
     ("solarclub", "SolarClub", "SaaS · Energia solar",
-     "Plataforma para integradoras solares, com CRM, propostas, documentos e gestão de projetos.",
-     ["Go", "Vue 3", "PostgreSQL"], "EM DESENVOLVIMENTO", PURPLE),
+     "Gestão comercial e operacional multiempresa para integradoras solares. Go (Chi, PGX, SQLC, Goose e River), PostgreSQL 18 com RLS, Vue 3/TypeScript, OpenAPI, SSE, Playwright e Vitest.",
+     ["Go", "Vue 3", "PostgreSQL 18", "PGX v5", "SQLC", "Goose", "River", "RLS"], "EM DESENVOLVIMENTO", PURPLE),
+    ("delivery", "Delivery", "Plataforma · Entregas",
+     "Pedidos e entregas multiempresa com recursos geográficos e planejamento de rotas. API em Go 1.27, PostgreSQL/PostGIS e frontend Vue 3/TypeScript com Leaflet, Docker e testes.",
+     ["Go 1.27", "PostgreSQL", "PostGIS", "Vue 3", "TypeScript", "Leaflet", "Docker", "Testes"], "EM DESENVOLVIMENTO", BLUE),
     ("agropulso", "AgroPulso", "PWA · Campo",
-     "Caderno digital para registros de safras, atividades, despesas e colheitas, inclusive offline.",
-     ["PWA", "TypeScript", "SQLite"], "DEMONSTRAÇÃO", GREEN),
+     "Caderno digital para registros de safras, atividades, despesas e colheitas, com operação offline. Publicado para demonstração; validação em campo pendente.",
+     ["PWA", "TypeScript", "SQLite", "Offline-first"], "DEMONSTRAÇÃO", GREEN),
     ("reparo360", "Reparo360", "Gestão · Assistência técnica",
-     "Ordens de serviço, orçamentos, acompanhamento por QR Code e controle multiempresa.",
-     ["React", "Fastify", "PostgreSQL"], "VALIDAÇÃO TÉCNICA", ORANGE),
+     "Sistema multiempresa para assistência técnica, com ordens de serviço, orçamentos, acompanhamento por QR Code e controle dos atendimentos. Em validação técnica.",
+     ["React", "Fastify", "PostgreSQL", "RLS", "Multi-tenant", "QR Code"], "VALIDAÇÃO TÉCNICA", ORANGE),
     ("clinica-one", "Clínica One", "Sistema · Clínicas",
-     "Projeto demonstrativo para gestão clínica, com permissões, auditoria e isolamento entre empresas.",
-     ["React", "Fastify", "PostgreSQL"], "DEMONSTRAÇÃO", PURPLE),
-    ("delivery", "Delivery", "Backend · Rotas",
-     "Gestão de entregas com API em Go, interface Vue e planejamento de rotas.",
-     ["Go", "Vue 3", "PostGIS"], "EM DESENVOLVIMENTO", BLUE),
-    ("jarvis", "JARVIS", "Desktop · Assistente",
-     "Assistente pessoal para Windows, com Python, SQLite, voz e integração com IA.",
-     ["Python", "SQLite", "IA"], "PROJETO PESSOAL", PINK),
+     "Projeto demonstrativo com gestão clínica, permissões, auditoria e isolamento entre empresas. Integrações externas simuladas; não utilizar dados reais de pacientes.",
+     ["React", "Fastify", "PostgreSQL", "RLS", "RBAC", "Auditoria"], "DEMONSTRAÇÃO", PURPLE),
     ("nebulance", "Nebulance", "Godot · Jogos",
-     "Protótipo de jogo em Godot, ainda na fase de experimentação e graybox.",
+     "Protótipo experimental de jogo desenvolvido com Godot, ainda na fase de experimentação e graybox.",
      ["Godot", "GDScript"], "PROTÓTIPO", PURPLE),
     ("portfolio", "Portfólio", "Web · Portfólio",
-     "Site próprio para apresentar projetos, tecnologias e informações profissionais.",
+     "Site pessoal para apresentar projetos, tecnologias e informações profissionais.",
      ["React", "TypeScript", "Express"], "PUBLICADO", BLUE),
 ]
 
