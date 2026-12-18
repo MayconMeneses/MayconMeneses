@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <path d="M20 30c0-9 19.7-16 44-16s44 7 44 16v68c0 9-19.7 16-44 16s-44-7-44-16V30Z" fill="#dbeafe" stroke="#2563eb" stroke-width="6"/>
+  <path d="M20 30c0 9 19.7 16 44 16s44-7 44-16M20 52c0 9 19.7 16 44 16s44-7 44-16M20 75c0 9 19.7 16 44 16s44-7 44-16" fill="none" stroke="#2563eb" stroke-width="5"/>
+  <text x="64" y="61" fill="#1d4ed8" font-family="Arial,sans-serif" font-size="20" font-weight="800" text-anchor="middle">SQL</text>
+</svg>
