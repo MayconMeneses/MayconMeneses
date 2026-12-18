@@ -8,7 +8,7 @@
 
 </div>
 
-<p align="center"><img src="profile/about.svg" width="100%" alt="Apresentação de Maycon e seu processo de desenvolvimento" /></p>
+<p align="center"><img src="profile/about.svg" width="100%" alt="Apresentação profissional: desenvolvimento Full Stack, projetos próprios e experiência como Supervisor do Setor de Endemias, coordenando 15 profissionais." /></p>
 
 <img src="profile/title-projetos.svg" width="100%" alt="Projetos" />
 
@@ -28,7 +28,7 @@
 
 </div>
 
-<sub>TecnoCel está em homologação. SolarClub segue em desenvolvimento. Reparo360 continua em validação técnica. AgroPulso está disponível para demonstração, mas a validação em campo ainda está pendente. Clínica One é demonstrativa e não deve receber dados reais de pacientes.</sub>
+<sub>TecnoCel possui repositório público e está em homologação. SolarClub segue em desenvolvimento. Reparo360 continua em validação técnica. AgroPulso está disponível para demonstração, mas a validação em campo ainda está pendente. Clínica One é demonstrativa e não deve receber dados reais de pacientes.</sub>
 
 <img src="profile/title-stack.svg" width="100%" alt="Tecnologias" />
 
@@ -37,7 +37,7 @@
 <img src="profile/title-formacao.svg" width="100%" alt="Formação" />
 
 <p align="center">
-  <img src="profile/formation.svg" width="100%" alt="Análise e Desenvolvimento de Sistemas na UniFatecie, Técnico em Informática concluído e inglês básico em curso." />
+  <img src="profile/formation.svg" width="100%" alt="Análise e Desenvolvimento de Sistemas na UniFatecie, Técnico em Informática concluído e inglês em nível básico, em evolução por meio do curso." />
 </p>
 
 <img src="profile/title-atividade.svg" width="100%" alt="Atividade no GitHub" />

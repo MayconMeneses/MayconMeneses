@@ -136,18 +136,17 @@ def about():
     {text(28, 83, "Do processo ao sistema.", 27, TEXT, 700)}
     <line x1="28" y1="105" x2="820" y2="105" stroke="{BORDER}"/>
     {text(28, 137, "Sou desenvolvedor Full Stack Júnior e estudante de Análise e", 16, TEXT, 500)}
-    {text(28, 160, "Desenvolvimento de Sistemas. Tenho construído sistemas de gestão,", 16, TEXT, 500)}
+    {text(28, 160, "Desenvolvimento de Sistemas. Construo sistemas de gestão,", 16, TEXT, 500)}
     {text(28, 183, "aplicações web, APIs e ferramentas para trabalhar com dados.", 16, TEXT, 500)}
     <line x1="28" y1="204" x2="820" y2="204" stroke="{BORDER}" stroke-opacity=".7"/>
-    {text(28, 235, "Gosto de entender primeiro o processo que precisa ser resolvido.", 16, TEXT, 500)}
-    {text(28, 258, "Depois monto as partes: banco de dados, backend, interface e testes.", 16, TEXT, 500)}
-    {text(28, 281, "Minha experiência com desenvolvimento vem principalmente dos", 16, TEXT, 500)}
-    {text(28, 304, "projetos que planejo, implemento e mantenho.", 16, TEXT, 500)}
+    {text(28, 235, "Minha experiência prática em software vem de projetos próprios:", 16, TEXT, 500)}
+    {text(28, 258, "planejo, implemento e mantenho soluções do banco de dados à", 16, TEXT, 500)}
+    {text(28, 281, "interface, com atenção a regras de negócio, segurança e testes.", 16, TEXT, 500)}
     <line x1="28" y1="326" x2="820" y2="326" stroke="{BORDER}" stroke-opacity=".7"/>
-    {text(28, 357, "Minha trajetória profissional anterior foi em outra área, com", 16, TEXT, 500)}
-    {text(28, 380, "trabalho de campo, organização de equipes e análise de dados.", 16, TEXT, 500)}
-    {text(28, 403, "Isso me ajuda a entender como as pessoas usam um sistema", 16, TEXT, 500)}
-    {text(28, 426, "no dia a dia.", 16, TEXT, 500)}
+    {text(28, 357, "Desde 2016, atuo no setor público. Hoje sou Supervisor do Setor", 16, TEXT, 500)}
+    {text(28, 380, "de Endemias em Croatá e coordeno uma equipe de 15 profissionais,", 16, GREEN, 700)}
+    {text(28, 403, "organizando áreas e campanhas e analisando dados de campo.", 16, TEXT, 500)}
+    {text(28, 426, "Essa vivência fortalece minha visão de processos e pessoas.", 16, MUTED, 500)}
 
     <rect x="850" y="32" width="322" height="410" rx="13" fill="{PANEL}" stroke="{BORDER}"/>
     <path d="M850 45a13 13 0 0 1 13-13h296a13 13 0 0 1 13 13v29H850z" fill="{PANEL_2}"/>
@@ -177,7 +176,7 @@ def about():
     <rect x="28" y="451" width="1144" height="2" rx="1" fill="{BORDER}"/>
     <rect x="28" y="451" width="235" height="2" rx="1" fill="url(#about-accent)"/>
     """
-    save("about.svg", svg(w, h, body, "Sobre Maycon Meneses — desenvolvimento Full Stack"))
+    save("about.svg", svg(w, h, body, "Sobre Maycon Meneses — desenvolvimento Full Stack e coordenação operacional"))
 
 def project_card(slug, title, category, description, stack, status, color):
     w, h = 430, 190
