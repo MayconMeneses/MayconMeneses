@@ -289,30 +289,80 @@ def stats_card(data):
         parts.append(text(x, 111, label, 10, color, 700, family="monospace"))
     return svg(w, h, "".join(parts), "Resumo de atividade no GitHub")
 
+LANGUAGE_ICON_FILES = {
+    "TypeScript": "typescript.svg",
+    "HTML": "html.svg",
+    "HTML5": "html.svg",
+    "Python": "python.svg",
+    "PHP": "php.svg",
+    "JavaScript": "javascript.svg",
+    "Go": "go.svg",
+    "GDScript": "godot.svg",  # símbolo do Godot; não há ícone Devicon específico para GDScript
+    "Godot": "godot.svg",
+    "Vue": "vue.svg",
+    "Vue.js": "vue.svg",
+    "Java": "java.svg",
+    "C": "c.svg",
+}
+
+
+def language_icon_markup(name, x, y, size):
+    """Incorpora o SVG do ícone ao card, sem depender de imagens externas."""
+    filename = LANGUAGE_ICON_FILES.get(name)
+    icon_path = ROOT / "icons" / filename if filename else None
+
+    if icon_path and icon_path.exists():
+        raw = icon_path.read_text(encoding="utf-8").strip()
+        close = raw.find(">")
+        end = raw.rfind("</svg>")
+        if raw.startswith("<svg") and close > 0 and end > close:
+            opening = raw[:close + 1]
+            opening = opening.replace(
+                "<svg",
+                f'<svg x="{x:.1f}" y="{y:.1f}" width="{size}" height="{size}"',
+                1,
+            )
+            return opening + raw[close + 1:end] + "</svg>"
+
+    # Ícone neutro para linguagens ainda sem um SVG próprio na pasta.
+    cx, cy = x + size / 2, y + size / 2
+    return (
+        f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="{size/2:.1f}" '
+        f'fill="{PANEL_2}" stroke="{BORDER}"/>'
+        + text(cx, cy + 7, "</>", 19, BLUE, 700, "middle", "monospace")
+    )
+
+
 def languages_card(data):
-    w, h = 880, 160
+    w, h = 880, 176
     parts = [f'<rect x=".5" y=".5" width="{w-1}" height="{h-1}" rx="12" fill="{PANEL}" stroke="{BORDER}"/>']
-    parts.append(text(24, 34, "LINGUAGENS NOS REPOSITÓRIOS", 11, PURPLE, 700, family="monospace"))
+    parts.append(text(24, 29, "LINGUAGENS MAIS PRESENTES NOS REPOSITÓRIOS", 11, PURPLE, 700, family="monospace"))
+
     if not data or not data["languages"]:
-        parts.append(text(24, 83, "Aguardando acesso aos dados de linguagens dos repositórios.", 14, MUTED))
+        parts.append(text(24, 88, "Aguardando acesso aos dados de linguagens dos repositórios.", 14, MUTED))
         return svg(w, h, "".join(parts), "Linguagens dos repositórios")
+
     selected = data["languages"][:8]
-    total = sum(item[2] for item in selected)
-    x, y, bar_w = 24, 55, 832
-    parts.append(f'<rect x="{x}" y="{y}" width="{bar_w}" height="14" rx="7" fill="{BORDER}"/>')
-    current = x
+    bar_x, bar_y, bar_w = 24, 43, 832
+    parts.append(f'<rect x="{bar_x}" y="{bar_y}" width="{bar_w}" height="9" rx="4.5" fill="{BORDER}"/>')
+    current_x = bar_x
     for name, color, pct in selected:
         segment = bar_w * pct / 100
-        parts.append(f'<rect x="{current:.1f}" y="{y}" width="{segment:.1f}" height="14" fill="{color}"/>')
-        current += segment
-    for i, (name, color, pct) in enumerate(selected):
-        col, row = i % 4, i // 4
-        lx, ly = 25 + col * 215, 100 + row * 28
-        parts.append(f'<circle cx="{lx+5}" cy="{ly-4}" r="5" fill="{color}"/>')
-        parts.append(text(lx+18, ly, name, 12, TEXT, 600))
-        parts.append(text(lx+185, ly, f"{pct:.1f}%", 11, MUTED, 500, "end", "monospace"))
-    return svg(w, h, "".join(parts), "Linguagens dos repositórios públicos e privados")
+        parts.append(
+            f'<rect x="{current_x:.1f}" y="{bar_y}" width="{segment:.1f}" height="9" fill="{color}"/>'
+        )
+        current_x += segment
 
+    cell_width = bar_w / len(selected)
+    icon_size = 44
+    icon_y = 65
+    for index, (name, color, pct) in enumerate(selected):
+        center_x = bar_x + cell_width * (index + 0.5)
+        parts.append(language_icon_markup(name, center_x - icon_size / 2, icon_y, icon_size))
+        parts.append(text(center_x, 132, name, 12, TEXT, 600, "middle"))
+        parts.append(text(center_x, 153, f"{pct:.1f}%", 11, MUTED, 500, "middle", "monospace"))
+
+    return svg(w, h, "".join(parts), "Linguagens mais presentes nos repositórios públicos e privados")
 def contributions_3d(data):
     w, h = 880, 285
     parts = [f'<rect x=".5" y=".5" width="{w-1}" height="{h-1}" rx="12" fill="{PANEL}" stroke="{BORDER}"/>']
