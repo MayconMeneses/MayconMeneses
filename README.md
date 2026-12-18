@@ -36,14 +36,15 @@
 
 <img src="profile/title-formacao.svg" width="100%" alt="Formação" />
 
-
-- Análise e Desenvolvimento de Sistemas — UniFatecie (em andamento)
-- Técnico em Informática — concluído
-- Inglês — B1
+<p align="center">
+  <img src="profile/formation.svg" width="100%" alt="Análise e Desenvolvimento de Sistemas na UniFatecie, Técnico em Informática concluído e inglês básico em curso." />
+</p>
 
 <img src="profile/title-atividade.svg" width="100%" alt="Atividade no GitHub" />
 
-Os cards e gráficos são gerados por Python. O GitHub Actions cuida da atualização diária.
+<p align="center">
+  <img src="profile/activity-pipeline.svg" width="100%" alt="Pipeline de métricas: Python 3.12 e GitHub Actions geram e atualizam os SVGs diariamente e após push na main." />
+</p>
 
 <div align="center">
 
@@ -55,7 +56,14 @@ Os cards e gráficos são gerados por Python. O GitHub Actions cuida da atualiza
 
 <img src="profile/title-contato.svg" width="100%" alt="Contato" />
 
-Estou buscando uma oportunidade júnior em desenvolvimento Backend ou Full Stack.
+<p align="center">
+  <img src="profile/contact-panel.svg" width="100%" alt="Maycon está aberto a oportunidades júnior em Backend, Full Stack e Desenvolvimento de Software." />
+</p>
 
-[Portfólio](https://www.mmsystem.tech/) · [LinkedIn](https://www.linkedin.com/in/maycon-meneses/) · [GitHub](https://github.com/MayconMeneses)
+<div align="center">
 
+<a href="https://www.mmsystem.tech/"><img src="https://img.shields.io/badge/PORTFÓLIO-17233B?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Acessar portfólio" /></a>
+<a href="https://www.linkedin.com/in/maycon-meneses/"><img src="https://img.shields.io/badge/LINKEDIN-17233B?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="Conectar no LinkedIn" /></a>
+<a href="https://github.com/MayconMeneses"><img src="https://img.shields.io/badge/GITHUB-17233B?style=for-the-badge&logo=github&logoColor=8B7CFF" alt="Abrir perfil no GitHub" /></a>
+
+</div>

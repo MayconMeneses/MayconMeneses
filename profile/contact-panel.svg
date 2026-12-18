@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="132" viewBox="0 0 880 132" role="img">
+  <title>Maycon Meneses está aberto a oportunidades júnior em Backend ou Full Stack</title>
+  <defs>
+    <linearGradient id="contact-accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8b7cff"/>
+      <stop offset="1" stop-color="#38bdf8"/>
+    </linearGradient>
+    <radialGradient id="contact-glow">
+      <stop offset="0" stop-color="#8b7cff" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#8b7cff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="contact-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#38bdf8" stroke-opacity=".045"/>
+    </pattern>
+  </defs>
+  <rect x=".5" y=".5" width="879" height="131" rx="12" fill="#111a2e" stroke="#263752"/>
+  <rect x="1" y="1" width="878" height="130" rx="12" fill="url(#contact-grid)"/>
+  <ellipse cx="195" cy="4" rx="290" ry="145" fill="url(#contact-glow)"/>
+  <rect x="20" y="22" width="3" height="19" rx="1.5" fill="url(#contact-accent)"/>
+  <text x="34" y="35" fill="#38bdf8" font-family="monospace" font-size="10" font-weight="700" text-anchor="start">CONEXÃO PROFISSIONAL / NEXT STEP</text>
+  <text x="24" y="75" fill="#e7eefb" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="start">Aberto a oportunidades Júnior</text>
+  <text x="25" y="101" fill="#91a4c2" font-family="Arial, sans-serif" font-size="12" font-weight="500" text-anchor="start">Backend · Full Stack · Desenvolvimento de Software</text>
+  <rect x="632" y="25" width="220" height="82" rx="10" fill="#17233b" stroke="#344663"/>
+  <circle cx="654" cy="48" r="5" fill="#4ade80"/>
+  <circle cx="654" cy="48" r="9" fill="none" stroke="#4ade80" stroke-opacity=".35"/>
+  <text x="671" y="51" fill="#91a4c2" font-family="monospace" font-size="9" font-weight="600" text-anchor="start">OPPORTUNITY STATUS</text>
+  <text x="650" y="80" fill="#4ade80" font-family="monospace" font-size="13" font-weight="700" text-anchor="start">OPEN TO WORK</text>
+  <path d="M650 91h178" stroke="#344663"/>
+  <path d="M650 91h76" stroke="url(#contact-accent)" stroke-width="2" stroke-linecap="round"/>
+  <path d="M842 15h14M856 15v14M24 117h14M24 117v-14" fill="none" stroke="#263752" stroke-width="1.5" stroke-linecap="round"/>
+</svg>
