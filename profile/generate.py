@@ -114,23 +114,70 @@ def section(name, number, label):
     save(f"title-{name}.svg", svg(w, h, body, label))
 
 def about():
-    w, h = 880, 230
+    w, h = 1200, 475
     body = f"""
-    <rect x=".5" y=".5" width="{w-1}" height="{h-1}" rx="12" fill="{PANEL}" stroke="{BORDER}"/>
-    {text(28, 46, "Gosto de pegar um problema real e construir a solução por partes:", 18, TEXT, 600)}
-    {text(28, 75, "modelagem dos dados, API, interface e testes.", 18, TEXT, 600)}
-    <line x1="28" y1="101" x2="852" y2="101" stroke="{BORDER}"/>
-    <circle cx="36" cy="132" r="4" fill="{BLUE}"/>
-    {text(54, 137, "FORMAÇÃO", 11, BLUE, 700, family="monospace")}
-    {text(190, 137, "Análise e Desenvolvimento de Sistemas · UniFatecie", 15, TEXT)}
-    <circle cx="36" cy="166" r="4" fill="{PURPLE}"/>
-    {text(54, 171, "FOCO", 11, PURPLE, 700, family="monospace")}
-    {text(190, 171, "Backend, aplicações web e bancos relacionais", 15, TEXT)}
-    <circle cx="36" cy="200" r="4" fill="{GREEN}"/>
-    {text(54, 205, "BUSCANDO", 11, GREEN, 700, family="monospace")}
-    {text(190, 205, "Oportunidade Júnior em desenvolvimento", 15, TEXT)}
+    <defs>
+      <linearGradient id="about-accent" x1="0" x2="1">
+        <stop offset="0" stop-color="{PURPLE}"/><stop offset="1" stop-color="{BLUE}"/>
+      </linearGradient>
+      <pattern id="about-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+        <path d="M24 0H0V24" fill="none" stroke="{BLUE}" stroke-opacity=".055"/>
+      </pattern>
+      <radialGradient id="about-glow">
+        <stop stop-color="{PURPLE}" stop-opacity=".18"/><stop offset="1" stop-color="{PURPLE}" stop-opacity="0"/>
+      </radialGradient>
+    </defs>
+    <rect width="{w}" height="{h}" rx="16" fill="{BG}"/>
+    <rect width="{w}" height="{h}" rx="16" fill="url(#about-grid)"/>
+    <ellipse cx="95" cy="25" rx="500" ry="350" fill="url(#about-glow)"/>
+    <rect x=".5" y=".5" width="{w-1}" height="{h-1}" rx="16" fill="none" stroke="{BORDER}"/>
+    <rect x="0" y="32" width="4" height="42" rx="2" fill="url(#about-accent)"/>
+    {text(28, 43, "IDENTIDADE / PERFIL", 11, BLUE, 700, family="monospace")}
+    {text(28, 83, "Do processo ao sistema.", 27, TEXT, 700)}
+    <line x1="28" y1="105" x2="820" y2="105" stroke="{BORDER}"/>
+    {text(28, 137, "Sou desenvolvedor Full Stack Júnior e estudante de Análise e", 16, TEXT, 500)}
+    {text(28, 160, "Desenvolvimento de Sistemas. Tenho construído sistemas de gestão,", 16, TEXT, 500)}
+    {text(28, 183, "aplicações web, APIs e ferramentas para trabalhar com dados.", 16, TEXT, 500)}
+    <line x1="28" y1="204" x2="820" y2="204" stroke="{BORDER}" stroke-opacity=".7"/>
+    {text(28, 235, "Gosto de entender primeiro o processo que precisa ser resolvido.", 16, TEXT, 500)}
+    {text(28, 258, "Depois monto as partes: banco de dados, backend, interface e testes.", 16, TEXT, 500)}
+    {text(28, 281, "Minha experiência com desenvolvimento vem principalmente dos", 16, TEXT, 500)}
+    {text(28, 304, "projetos que planejo, implemento e mantenho.", 16, TEXT, 500)}
+    <line x1="28" y1="326" x2="820" y2="326" stroke="{BORDER}" stroke-opacity=".7"/>
+    {text(28, 357, "Minha trajetória profissional anterior foi em outra área, com", 16, TEXT, 500)}
+    {text(28, 380, "trabalho de campo, organização de equipes e análise de dados.", 16, TEXT, 500)}
+    {text(28, 403, "Isso me ajuda a entender como as pessoas usam um sistema", 16, TEXT, 500)}
+    {text(28, 426, "no dia a dia.", 16, TEXT, 500)}
+
+    <rect x="850" y="32" width="322" height="410" rx="13" fill="{PANEL}" stroke="{BORDER}"/>
+    <path d="M850 45a13 13 0 0 1 13-13h296a13 13 0 0 1 13 13v29H850z" fill="{PANEL_2}"/>
+    <circle cx="872" cy="53" r="4" fill="#fb7185"/><circle cx="887" cy="53" r="4" fill="#fbbf24"/><circle cx="902" cy="53" r="4" fill="{GREEN}"/>
+    {text(1011, 57, "BUILD PIPELINE", 10, MUTED, 700, "middle", "monospace")}
+
+    <path d="M888 127V357" stroke="{BORDER}" stroke-width="2" stroke-dasharray="4 6"/>
+    <circle cx="888" cy="125" r="17" fill="{BLUE}" fill-opacity=".14" stroke="{BLUE}"/>
+    {text(888, 131, "DB", 11, BLUE, 700, "middle", "monospace")}
+    {text(919, 121, "DADOS", 12, BLUE, 700, family="monospace")}
+    {text(919, 142, "Modelo e estrutura", 12, MUTED)}
+
+    <circle cx="888" cy="207" r="17" fill="{PURPLE}" fill-opacity=".14" stroke="{PURPLE}"/>
+    {text(888, 213, "API", 10, PURPLE, 700, "middle", "monospace")}
+    {text(919, 203, "BACKEND", 12, PURPLE, 700, family="monospace")}
+    {text(919, 224, "Regras e integrações", 12, MUTED)}
+
+    <circle cx="888" cy="289" r="17" fill="{GREEN}" fill-opacity=".14" stroke="{GREEN}"/>
+    {text(888, 295, "UI", 11, GREEN, 700, "middle", "monospace")}
+    {text(919, 285, "INTERFACE", 12, GREEN, 700, family="monospace")}
+    {text(919, 306, "Fluxos de uso", 12, MUTED)}
+
+    <circle cx="888" cy="371" r="17" fill="{ORANGE}" fill-opacity=".14" stroke="{ORANGE}"/>
+    {text(888, 377, "QA", 11, ORANGE, 700, "middle", "monospace")}
+    {text(919, 367, "TESTES", 12, ORANGE, 700, family="monospace")}
+    {text(919, 388, "Verificação e ajustes", 12, MUTED)}
+    <rect x="28" y="451" width="1144" height="2" rx="1" fill="{BORDER}"/>
+    <rect x="28" y="451" width="235" height="2" rx="1" fill="url(#about-accent)"/>
     """
-    save("about.svg", svg(w, h, body, "Sobre Maycon"))
+    save("about.svg", svg(w, h, body, "Sobre Maycon Meneses — desenvolvimento Full Stack"))
 
 def project_card(slug, title, category, description, stack, status, color):
     w, h = 430, 190
@@ -164,6 +211,12 @@ PROJECTS = [
     ("dashboard", "Dashboard Universal", "Desktop · Dados",
      "Importa planilhas e arquivos geográficos e transforma os dados em gráficos, mapas e relatórios.",
      ["React", "Electron", "SQLite"], "PUBLICADO", BLUE),
+    ("tecnocel", "TecnoCel", "SaaS · Assistência técnica",
+     "Gestão multiempresa para lojas de celulares, com OS, orçamentos, financeiro e garantias.",
+     ["Laravel", "PHP", "PostgreSQL"], "HOMOLOGAÇÃO", ORANGE),
+    ("solarclub", "SolarClub", "SaaS · Energia solar",
+     "Plataforma para integradoras solares, com CRM, propostas, documentos e gestão de projetos.",
+     ["Go", "Vue 3", "PostgreSQL"], "EM DESENVOLVIMENTO", PURPLE),
     ("agropulso", "AgroPulso", "PWA · Campo",
      "Caderno digital para registros de safras, atividades, despesas e colheitas, inclusive offline.",
      ["PWA", "TypeScript", "SQLite"], "DEMO", GREEN),
@@ -182,6 +235,9 @@ PROJECTS = [
     ("nebulance", "Nebulance", "Godot · Jogos",
      "Protótipo de jogo em Godot, ainda na fase de experimentação e graybox.",
      ["Godot", "GDScript"], "PROTÓTIPO", PURPLE),
+    ("portfolio", "Portfólio", "Web · Portfólio",
+     "Site próprio para apresentar projetos, tecnologias e informações profissionais.",
+     ["React", "TypeScript", "Express"], "PUBLICADO", BLUE),
 ]
 
 def gql(query, variables, token):
@@ -363,6 +419,87 @@ def languages_card(data):
         parts.append(text(center_x, 153, f"{pct:.1f}%", 11, MUTED, 500, "middle", "monospace"))
 
     return svg(w, h, "".join(parts), "Linguagens mais presentes nos repositórios públicos e privados")
+
+TECH_ICON_FILES = {
+    "TypeScript": "typescript.svg",
+    "JavaScript": "javascript.svg",
+    "Node.js": "nodejs.svg",
+    "React": "react.svg",
+    "Fastify": "fastify.svg",
+    "Express": "express.svg",
+    "SQL": "sql.svg",
+    "PostgreSQL": "postgresql.svg",
+    "SQLite": "sqlite.svg",
+    "Docker": "docker.svg",
+    "Go": "go.svg",
+    "Vue 3": "vue.svg",
+    "Python": "python.svg",
+    "PHP": "php.svg",
+    "Laravel": "laravel.svg",
+    "Electron": "electron.svg",
+    "Chart.js": "chartjs.svg",
+    "Leaflet": "leaflet.svg",
+    "Playwright": "playwright.svg",
+    "Vitest": "vitest.svg",
+}
+
+
+def technology_icon_markup(name, x, y, size):
+    """Incorpora o logo SVG local para não depender de CDN no README."""
+    filename = TECH_ICON_FILES.get(name)
+    icon_path = ROOT / "icons" / filename if filename else None
+    if icon_path and icon_path.exists():
+        raw = icon_path.read_text(encoding="utf-8").strip()
+        close = raw.find(">")
+        end = raw.rfind("</svg>")
+        if raw.startswith("<svg") and close > 0 and end > close:
+            opening = raw[:close + 1]
+            opening = opening.replace(
+                "<svg",
+                f'<svg x="{x:.1f}" y="{y:.1f}" width="{size}" height="{size}"',
+                1,
+            )
+            return opening + raw[close + 1:end] + "</svg>"
+    cx, cy = x + size / 2, y + size / 2
+    return (
+        f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="{size/2:.1f}" '
+        f'fill="{PANEL_2}" stroke="{BORDER}"/>'
+        + text(cx, cy + 6, "</>", 16, BLUE, 700, "middle", "monospace")
+    )
+
+
+def technology_card():
+    w, h = 880, 445
+    groups = [
+        ("NO DIA A DIA DOS PROJETOS", [
+            "TypeScript", "JavaScript", "Node.js", "React", "Fastify",
+            "Express", "SQL", "PostgreSQL", "SQLite", "Docker",
+        ], 12),
+        ("TAMBÉM USO", [
+            "Go", "Vue 3", "Python", "PHP", "Laravel",
+            "Electron", "Chart.js", "Leaflet", "Playwright", "Vitest",
+        ], 229),
+    ]
+    parts = [
+        f'<rect x=".5" y=".5" width="{w-1}" height="{h-1}" rx="12" fill="{PANEL}" stroke="{BORDER}"/>'
+    ]
+    for title, items, top in groups:
+        parts.append(text(24, top + 17, title, 11, PURPLE if top < 100 else BLUE, 700, family="monospace"))
+        for index, name in enumerate(items):
+            col, row = index % 5, index // 5
+            x = 22 + col * 168
+            y = top + 30 + row * 88
+            parts.append(
+                f'<rect x="{x}" y="{y}" width="158" height="78" rx="9" '
+                f'fill="{PANEL_2}" stroke="{BORDER}"/>'
+            )
+            icon_size = 36
+            icon_x = x + (158 - icon_size) / 2
+            icon_y = y + 6
+            parts.append(technology_icon_markup(name, icon_x, icon_y, icon_size))
+            parts.append(text(x + 79, y + 68, name, 11, TEXT, 600, "middle"))
+    return svg(w, h, "".join(parts), "Tecnologias usadas nos projetos")
+
 def contributions_3d(data):
     w, h = 880, 285
     parts = [f'<rect x=".5" y=".5" width="{w-1}" height="{h-1}" rx="12" fill="{PANEL}" stroke="{BORDER}"/>']
@@ -413,6 +550,7 @@ def main():
         print(f"Não foi possível consultar as estatísticas: {error}")
     save("stats.svg", stats_card(data))
     save("languages.svg", languages_card(data))
+    save("stack.svg", technology_card())
     save("contributions-3d.svg", contributions_3d(data))
     print("Arquivos do perfil gerados.")
 
