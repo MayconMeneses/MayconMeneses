@@ -1,15 +1,62 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="230" viewBox="0 0 880 230" role="img"><title>Sobre Maycon</title>
-    <rect x=".5" y=".5" width="879" height="229" rx="12" fill="#111a2e" stroke="#263752"/>
-    <text x="28" y="46" fill="#e7eefb" font-family="Arial, sans-serif" font-size="18" font-weight="600" text-anchor="start">Gosto de pegar um problema real e construir a solução por partes:</text>
-    <text x="28" y="75" fill="#e7eefb" font-family="Arial, sans-serif" font-size="18" font-weight="600" text-anchor="start">modelagem dos dados, API, interface e testes.</text>
-    <line x1="28" y1="101" x2="852" y2="101" stroke="#263752"/>
-    <circle cx="36" cy="132" r="4" fill="#38bdf8"/>
-    <text x="54" y="137" fill="#38bdf8" font-family="monospace" font-size="11" font-weight="700" text-anchor="start">FORMAÇÃO</text>
-    <text x="190" y="137" fill="#e7eefb" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start">Análise e Desenvolvimento de Sistemas · UniFatecie</text>
-    <circle cx="36" cy="166" r="4" fill="#8b7cff"/>
-    <text x="54" y="171" fill="#8b7cff" font-family="monospace" font-size="11" font-weight="700" text-anchor="start">FOCO</text>
-    <text x="190" y="171" fill="#e7eefb" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start">Backend, aplicações web e bancos relacionais</text>
-    <circle cx="36" cy="200" r="4" fill="#4ade80"/>
-    <text x="54" y="205" fill="#4ade80" font-family="monospace" font-size="11" font-weight="700" text-anchor="start">BUSCANDO</text>
-    <text x="190" y="205" fill="#e7eefb" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start">Oportunidade Júnior em desenvolvimento</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="475" viewBox="0 0 1200 475" role="img"><title>Sobre Maycon Meneses — desenvolvimento Full Stack</title>
+    <defs>
+      <linearGradient id="about-accent" x1="0" x2="1">
+        <stop offset="0" stop-color="#8b7cff"/><stop offset="1" stop-color="#38bdf8"/>
+      </linearGradient>
+      <pattern id="about-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+        <path d="M24 0H0V24" fill="none" stroke="#38bdf8" stroke-opacity=".055"/>
+      </pattern>
+      <radialGradient id="about-glow">
+        <stop stop-color="#8b7cff" stop-opacity=".18"/><stop offset="1" stop-color="#8b7cff" stop-opacity="0"/>
+      </radialGradient>
+    </defs>
+    <rect width="1200" height="475" rx="16" fill="#0b1020"/>
+    <rect width="1200" height="475" rx="16" fill="url(#about-grid)"/>
+    <ellipse cx="95" cy="25" rx="500" ry="350" fill="url(#about-glow)"/>
+    <rect x=".5" y=".5" width="1199" height="474" rx="16" fill="none" stroke="#263752"/>
+    <rect x="0" y="32" width="4" height="42" rx="2" fill="url(#about-accent)"/>
+    <text x="28" y="43" fill="#38bdf8" font-family="monospace" font-size="11" font-weight="700" text-anchor="start">IDENTIDADE / PERFIL</text>
+    <text x="28" y="83" fill="#e7eefb" font-family="Arial, sans-serif" font-size="27" font-weight="700" text-anchor="start">Do processo ao sistema.</text>
+    <line x1="28" y1="105" x2="820" y2="105" stroke="#263752"/>
+    <text x="28" y="137" fill="#e7eefb" font-family="Arial, sans-serif" font-size="16" font-weight="500" text-anchor="start">Sou desenvolvedor Full Stack Júnior e estudante de Análise e</text>
+    <text x="28" y="160" fill="#e7eefb" font-family="Arial, sans-serif" font-size="16" font-weight="500" text-anchor="start">Desenvolvimento de Sistemas. Tenho construído sistemas de gestão,</text>
+    <text x="28" y="183" fill="#e7eefb" font-family="Arial, sans-serif" font-size="16" font-weight="500" text-anchor="start">aplicações web, APIs e ferramentas para trabalhar com dados.</text>
+    <line x1="28" y1="204" x2="820" y2="204" stroke="#263752" stroke-opacity=".7"/>
+    <text x="28" y="235" fill="#e7eefb" font-family="Arial, sans-serif" font-size="16" font-weight="500" text-anchor="start">Gosto de entender primeiro o processo que precisa ser resolvido.</text>
+    <text x="28" y="258" fill="#e7eefb" font-family="Arial, sans-serif" font-size="16" font-weight="500" text-anchor="start">Depois monto as partes: banco de dados, backend, interface e testes.</text>
+    <text x="28" y="281" fill="#e7eefb" font-family="Arial, sans-serif" font-size="16" font-weight="500" text-anchor="start">Minha experiência com desenvolvimento vem principalmente dos</text>
+    <text x="28" y="304" fill="#e7eefb" font-family="Arial, sans-serif" font-size="16" font-weight="500" text-anchor="start">projetos que planejo, implemento e mantenho.</text>
+    <line x1="28" y1="326" x2="820" y2="326" stroke="#263752" stroke-opacity=".7"/>
+    <text x="28" y="357" fill="#e7eefb" font-family="Arial, sans-serif" font-size="16" font-weight="500" text-anchor="start">Minha trajetória profissional anterior foi em outra área, com</text>
+    <text x="28" y="380" fill="#e7eefb" font-family="Arial, sans-serif" font-size="16" font-weight="500" text-anchor="start">trabalho de campo, organização de equipes e análise de dados.</text>
+    <text x="28" y="403" fill="#e7eefb" font-family="Arial, sans-serif" font-size="16" font-weight="500" text-anchor="start">Isso me ajuda a entender como as pessoas usam um sistema</text>
+    <text x="28" y="426" fill="#e7eefb" font-family="Arial, sans-serif" font-size="16" font-weight="500" text-anchor="start">no dia a dia.</text>
+
+    <rect x="850" y="32" width="322" height="410" rx="13" fill="#111a2e" stroke="#263752"/>
+    <path d="M850 45a13 13 0 0 1 13-13h296a13 13 0 0 1 13 13v29H850z" fill="#17233b"/>
+    <circle cx="872" cy="53" r="4" fill="#fb7185"/><circle cx="887" cy="53" r="4" fill="#fbbf24"/><circle cx="902" cy="53" r="4" fill="#4ade80"/>
+    <text x="1011" y="57" fill="#91a4c2" font-family="monospace" font-size="10" font-weight="700" text-anchor="middle">BUILD PIPELINE</text>
+
+    <path d="M888 127V357" stroke="#263752" stroke-width="2" stroke-dasharray="4 6"/>
+    <circle cx="888" cy="125" r="17" fill="#38bdf8" fill-opacity=".14" stroke="#38bdf8"/>
+    <text x="888" y="131" fill="#38bdf8" font-family="monospace" font-size="11" font-weight="700" text-anchor="middle">DB</text>
+    <text x="919" y="121" fill="#38bdf8" font-family="monospace" font-size="12" font-weight="700" text-anchor="start">DADOS</text>
+    <text x="919" y="142" fill="#91a4c2" font-family="Arial, sans-serif" font-size="12" font-weight="400" text-anchor="start">Modelo e estrutura</text>
+
+    <circle cx="888" cy="207" r="17" fill="#8b7cff" fill-opacity=".14" stroke="#8b7cff"/>
+    <text x="888" y="213" fill="#8b7cff" font-family="monospace" font-size="10" font-weight="700" text-anchor="middle">API</text>
+    <text x="919" y="203" fill="#8b7cff" font-family="monospace" font-size="12" font-weight="700" text-anchor="start">BACKEND</text>
+    <text x="919" y="224" fill="#91a4c2" font-family="Arial, sans-serif" font-size="12" font-weight="400" text-anchor="start">Regras e integrações</text>
+
+    <circle cx="888" cy="289" r="17" fill="#4ade80" fill-opacity=".14" stroke="#4ade80"/>
+    <text x="888" y="295" fill="#4ade80" font-family="monospace" font-size="11" font-weight="700" text-anchor="middle">UI</text>
+    <text x="919" y="285" fill="#4ade80" font-family="monospace" font-size="12" font-weight="700" text-anchor="start">INTERFACE</text>
+    <text x="919" y="306" fill="#91a4c2" font-family="Arial, sans-serif" font-size="12" font-weight="400" text-anchor="start">Fluxos de uso</text>
+
+    <circle cx="888" cy="371" r="17" fill="#fb923c" fill-opacity=".14" stroke="#fb923c"/>
+    <text x="888" y="377" fill="#fb923c" font-family="monospace" font-size="11" font-weight="700" text-anchor="middle">QA</text>
+    <text x="919" y="367" fill="#fb923c" font-family="monospace" font-size="12" font-weight="700" text-anchor="start">TESTES</text>
+    <text x="919" y="388" fill="#91a4c2" font-family="Arial, sans-serif" font-size="12" font-weight="400" text-anchor="start">Verificação e ajustes</text>
+    <rect x="28" y="451" width="1144" height="2" rx="1" fill="#263752"/>
+    <rect x="28" y="451" width="235" height="2" rx="1" fill="url(#about-accent)"/>
     </svg>
