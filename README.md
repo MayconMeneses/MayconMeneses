@@ -1,81 +1,67 @@
-# Olá, sou Maycon Meneses 👋
+<div align="center">
 
-**Desenvolvedor Full Stack Júnior** · TypeScript · Node.js · React · SQL
+<img src="profile/header.svg" width="100%" alt="Maycon Meneses — Desenvolvedor Full Stack Júnior" />
 
-Desenvolvo aplicações web, APIs e sistemas de gestão, do modelo de dados à interface. Gosto de transformar necessidades reais em soluções funcionais, com atenção à organização do código, segurança, testes e experiência de uso.
+<a href="https://www.mmsystem.tech/"><img src="https://img.shields.io/badge/PORTFÓLIO-111827?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Portfólio" /></a>
+<a href="https://www.linkedin.com/in/maycon-meneses/"><img src="https://img.shields.io/badge/LINKEDIN-111827?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" /></a>
+<a href="https://github.com/MayconMeneses?tab=repositories"><img src="https://img.shields.io/badge/REPOSITÓRIOS-111827?style=for-the-badge&logo=github&logoColor=38BDF8" alt="Repositórios" /></a>
 
-📍 Croatá, Ceará, Brasil  
-🌐 [Portfólio](https://www.mmsystem.tech/) · [LinkedIn](https://www.linkedin.com/in/maycon-meneses/) · [GitHub](https://github.com/MayconMeneses)
+</div>
 
-## Sobre mim
+## Sobre
 
-Sou estudante de **Análise e Desenvolvimento de Sistemas (UniFatecie)** e tenho formação técnica em **Informática**. Minha experiência prática está concentrada em projetos próprios, incluindo um SaaS publicado e aplicações completas em desenvolvimento.
+Sou desenvolvedor Full Stack Júnior e estudante de Análise e Desenvolvimento de Sistemas. Tenho construído sistemas de gestão, aplicações web, APIs e ferramentas para trabalhar com dados.
 
-Também acumulo mais de nove anos de experiência profissional em outra área, com atividades de organização operacional, análise de dados e coordenação de equipes. Não contabilizo esse período como experiência profissional em desenvolvimento de software; ele complementa minha capacidade de entender processos e problemas de negócio.
+Gosto de entender primeiro o processo que precisa ser resolvido. Depois vou montando as partes: banco de dados, backend, interface e testes. A maior parte da minha experiência em desenvolvimento vem dos projetos que planejo, implemento e mantenho.
 
-Busco uma oportunidade como **Desenvolvedor Full Stack Júnior, Backend Júnior ou Desenvolvedor de Software Júnior**, na qual eu possa contribuir com minha experiência prática e evoluir trabalhando em equipe.
+Minha trajetória profissional anterior foi em outra área, com trabalho de campo, organização de equipes e análise de dados. Isso me ajuda a olhar para o problema além do código.
 
-## Stack principal
+## Projetos
 
-| Área | Tecnologias |
-| --- | --- |
-| **Front-end** | React, TypeScript, JavaScript, Vite, HTML, CSS, Tailwind CSS |
-| **Back-end e APIs** | Node.js, Express, Fastify, tRPC, APIs REST, Zod |
-| **Banco de dados** | PostgreSQL, MySQL/MariaDB, SQLite, SQL, Drizzle ORM |
-| **Desktop e dados** | Electron, Chart.js, Leaflet, PWA |
-| **Qualidade e ferramentas** | Git, GitHub, Docker, Docker Compose, GitHub Actions, Vitest, Playwright, ESLint |
+<div align="center">
 
-**Experiência complementar em projetos:** Python, Go, Vue 3, PHP e Laravel.  
-**Conhecimentos de formação:** Java e C.
+<a href="https://github.com/MayconMeneses/Comandiva"><img src="profile/projects/comandiva.svg" width="49%" alt="Comandiva — SaaS para restaurantes" /></a>
+<a href="https://github.com/MayconMeneses/Dashboard"><img src="profile/projects/dashboard.svg" width="49%" alt="Dashboard Universal — análise de dados" /></a>
+<a href="https://github.com/MayconMeneses/AgroPulso"><img src="profile/projects/agropulso.svg" width="49%" alt="AgroPulso — caderno digital de campo" /></a>
+<a href="https://github.com/MayconMeneses/Reparo360"><img src="profile/projects/reparo360.svg" width="49%" alt="Reparo360 — gestão de assistência técnica" /></a>
+<a href="https://github.com/MayconMeneses/Sistema-de-Clinica"><img src="profile/projects/clinica-one.svg" width="49%" alt="Clínica One — sistema demonstrativo de gestão clínica" /></a>
+<a href="https://github.com/MayconMeneses/Delivery"><img src="profile/projects/delivery.svg" width="49%" alt="Delivery — gestão de entregas e rotas" /></a>
+<a href="https://github.com/MayconMeneses/Jarvis"><img src="profile/projects/jarvis.svg" width="49%" alt="JARVIS — assistente pessoal para Windows" /></a>
+<a href="https://github.com/MayconMeneses/Nebulance"><img src="profile/projects/nebulance.svg" width="49%" alt="Nebulance — protótipo de jogo" /></a>
 
-## Projetos em destaque
+</div>
 
-### [Comandiva](https://github.com/MayconMeneses/Comandiva) — SaaS publicado
+## Tecnologias
 
-Plataforma de pedidos e gestão para restaurantes, com cardápio digital, pedidos, painel operacional, fila da cozinha, mesas com QR Code, permissões e integração de pagamentos.
+**No dia a dia dos projetos**
 
-**Stack:** React, TypeScript, Node.js, Express, tRPC, MySQL, Drizzle ORM e Docker.
+<code>TypeScript</code> <code>JavaScript</code> <code>Node.js</code> <code>React</code> <code>Fastify</code> <code>Express</code> <code>SQL</code> <code>PostgreSQL</code> <code>SQLite</code> <code>Docker</code>
 
-### [Dashboard Universal](https://github.com/MayconMeneses/Dashboard) — aplicação publicada para Windows
+**Também uso**
 
-Aplicação que importa arquivos como CSV, Excel, PDF, JSON, GeoJSON e KML/KMZ e transforma os dados em indicadores, gráficos, mapas e relatórios. O processamento dos arquivos ocorre localmente no computador.
+<code>Go</code> <code>Vue 3</code> <code>Python</code> <code>PHP</code> <code>Laravel</code> <code>Electron</code> <code>Chart.js</code> <code>Leaflet</code> <code>Playwright</code> <code>Vitest</code>
 
-**Stack:** React, TypeScript, Node.js, Fastify, SQLite, Electron, Chart.js e Leaflet.
+## Formação
 
-### [Reparo360](https://github.com/MayconMeneses/Reparo360) — em desenvolvimento e validação técnica
+- Análise e Desenvolvimento de Sistemas — UniFatecie (em andamento)
+- Técnico em Informática — concluído
+- Inglês — B1
 
-Sistema multiempresa para assistências técnicas, com ordens de serviço, diagnóstico, orçamentos, acompanhamento por QR Code, controle de acesso e auditoria. Ainda não está pronto para operação comercial com dados reais.
+## Atividade no GitHub
 
-**Stack:** React, TypeScript, Fastify, PostgreSQL, Drizzle ORM, Docker, Vitest e Playwright.
+As imagens abaixo são geradas por um script Python neste repositório. O GitHub Actions atualiza os arquivos diariamente.
 
-### [Clínica One](https://github.com/MayconMeneses/Sistema-de-Clinica) — ambiente de desenvolvimento
+<div align="center">
 
-Sistema demonstrativo de gestão clínica multiempresa. O projeto explora isolamento de dados com PostgreSQL RLS, permissões, autenticação, auditoria, integrações e testes. **Não deve ser usado com dados reais de pacientes.**
+<img src="profile/stats.svg" width="100%" alt="Resumo de atividade no GitHub" />
+<img src="profile/languages.svg" width="100%" alt="Linguagens dos repositórios" />
+<img src="profile/contributions-3d.svg" width="100%" alt="Calendário de contribuições em 3D" />
 
-**Stack:** React, TypeScript, Fastify, PostgreSQL, Docker, Vitest e Playwright.
+</div>
 
-### [Delivery](https://github.com/MayconMeneses/Delivery) — em desenvolvimento
+## Contato
 
-Plataforma de gestão operacional de entregas, com API, controle multiempresa, dados geográficos e planejamento de rotas.
+Estou buscando uma oportunidade júnior em desenvolvimento Backend ou Full Stack.
 
-**Stack:** Go, PostgreSQL/PostGIS, Vue 3, TypeScript, Python e OR-Tools.
+[Portfólio](https://www.mmsystem.tech/) · [LinkedIn](https://www.linkedin.com/in/maycon-meneses/) · [GitHub](https://github.com/MayconMeneses)
 
-## Outros projetos
-
-- **[AgroPulso](https://github.com/MayconMeneses/AgroPulso):** caderno de campo digital em PWA, com funcionamento offline, registros de safras, despesas, colheitas e relatórios. Está publicado para demonstração; a validação com produtores reais ainda está pendente.
-- **[JARVIS](https://github.com/MayconMeneses/Jarvis):** assistente pessoal para Windows, com Python, SQLite, voz, integração com modelos de IA e ferramentas. Ações sensíveis dependem de aprovação do usuário.
-
-## Formação e idiomas
-
-- **Análise e Desenvolvimento de Sistemas** — UniFatecie (em andamento).
-- **Técnico em Informática** — concluído.
-- **Português:** nativo.
-- **Inglês:** B1 — intermediário.
-
-## O que procuro
-
-Oportunidades **Júnior** em desenvolvimento Full Stack, Backend ou Software, preferencialmente com TypeScript, Node.js, React e bancos de dados relacionais. Tenho interesse em trabalho remoto e em equipes que valorizem colaboração, boas práticas e aprendizado contínuo.
-
----
-
-*Os projetos estão identificados conforme seu estágio atual. Repositórios em desenvolvimento são apresentados como demonstrações técnicas, não como produtos validados em operação comercial.*
