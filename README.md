@@ -31,6 +31,8 @@
 <div align="center">
 <a href="https://mmsystem.tech/comercial"><img src="https://img.shields.io/badge/COMANDIVA-APRESENTAÇÃO_COMERCIAL-17233B?style=for-the-badge&logo=googlechrome&logoColor=4ADE80" alt="Apresentação comercial do Comandiva" /></a>
 <a href="https://github.com/MayconMeneses/Dashboard/tree/main/universal"><img src="https://img.shields.io/badge/DASHBOARD-DOWNLOADS_E_DOCUMENTAÇÃO-17233B?style=for-the-badge&logo=github&logoColor=38BDF8" alt="Downloads e documentação do Dashboard Universal" /></a>
+<a href="https://agropulso.mmsystem.tech"><img src="https://img.shields.io/badge/AGROPULSO-DEMONSTRAÇÃO_PWA-17233B?style=for-the-badge&logo=googlechrome&logoColor=4ADE80" alt="Demonstração do AgroPulso" /></a>
+<a href="https://github.com/MayconMeneses/SolarClub/tree/main/docs/images"><img src="https://img.shields.io/badge/SOLARCLUB-GALERIA_DE_TELAS-17233B?style=for-the-badge&logo=github&logoColor=38BDF8" alt="Galeria de telas do SolarClub, com dados sintéticos" /></a>
 </div>
 
 <img src="profile/title-stack.svg" width="100%" alt="Tecnologias e práticas" />
