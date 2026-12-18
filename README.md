@@ -8,15 +8,7 @@
 
 </div>
 
-<img src="profile/title-sobre.svg" width="100%" alt="Sobre" />
-
-Sou desenvolvedor Full Stack Júnior e estudante de Análise e Desenvolvimento de Sistemas. Tenho construído sistemas de gestão, aplicações web, APIs e ferramentas para trabalhar com dados.
-
-Gosto de entender primeiro o processo que precisa ser resolvido. Depois vou montando as partes: banco de dados, backend, interface e testes. Minha experiência com desenvolvimento vem principalmente dos projetos que planejo, implemento e mantenho.
-
-Minha trajetória profissional anterior foi em outra área, com trabalho de campo, organização de equipes e análise de dados. Isso me ajuda a entender como as pessoas usam um sistema no dia a dia.
-
-<p align="center"><img src="profile/about.svg" width="100%" alt="Resumo sobre minha formação e foco de trabalho" /></p>
+<p align="center"><img src="profile/about.svg" width="100%" alt="Apresentação de Maycon e seu processo de desenvolvimento" /></p>
 
 <img src="profile/title-projetos.svg" width="100%" alt="Projetos" />
 
@@ -24,26 +16,23 @@ Minha trajetória profissional anterior foi em outra área, com trabalho de camp
 
 <a href="https://github.com/MayconMeneses/Comandiva"><img src="profile/projects/comandiva.svg" width="49%" alt="Comandiva — SaaS para restaurantes" /></a>
 <a href="https://github.com/MayconMeneses/Dashboard"><img src="profile/projects/dashboard.svg" width="49%" alt="Dashboard Universal — análise de dados" /></a>
+<a href="https://github.com/MayconMeneses/TecnoCel"><img src="profile/projects/tecnocel.svg" width="49%" alt="TecnoCel — gestão de assistência técnica" /></a>
+<a href="https://github.com/MayconMeneses/SolarClub"><img src="profile/projects/solarclub.svg" width="49%" alt="SolarClub — plataforma SaaS para integradoras solares" /></a>
 <a href="https://github.com/MayconMeneses/AgroPulso"><img src="profile/projects/agropulso.svg" width="49%" alt="AgroPulso — caderno digital de campo" /></a>
 <a href="https://github.com/MayconMeneses/Reparo360"><img src="profile/projects/reparo360.svg" width="49%" alt="Reparo360 — gestão de assistência técnica" /></a>
 <a href="https://github.com/MayconMeneses/Sistema-de-Clinica"><img src="profile/projects/clinica-one.svg" width="49%" alt="Clínica One — sistema demonstrativo de gestão clínica" /></a>
 <a href="https://github.com/MayconMeneses/Delivery"><img src="profile/projects/delivery.svg" width="49%" alt="Delivery — gestão de entregas e rotas" /></a>
 <a href="https://github.com/MayconMeneses/Jarvis"><img src="profile/projects/jarvis.svg" width="49%" alt="JARVIS — assistente pessoal para Windows" /></a>
 <a href="https://github.com/MayconMeneses/Nebulance"><img src="profile/projects/nebulance.svg" width="49%" alt="Nebulance — protótipo de jogo" /></a>
+<a href="https://github.com/MayconMeneses/Portif-lio"><img src="profile/projects/portfolio.svg" width="49%" alt="Portfólio — site pessoal MM System Creator" /></a>
 
 </div>
 
-<sub>Reparo360 ainda está em validação técnica. AgroPulso está disponível para demonstração, mas a validação em campo segue pendente. Clínica One é um projeto demonstrativo e não deve receber dados reais de pacientes.</sub>
+<sub>TecnoCel está em homologação. SolarClub segue em desenvolvimento. Reparo360 continua em validação técnica. AgroPulso está disponível para demonstração, mas a validação em campo ainda está pendente. Clínica One é demonstrativa e não deve receber dados reais de pacientes.</sub>
 
 <img src="profile/title-stack.svg" width="100%" alt="Tecnologias" />
 
-**No dia a dia dos projetos**
-
-<code>TypeScript</code> <code>JavaScript</code> <code>Node.js</code> <code>React</code> <code>Fastify</code> <code>Express</code> <code>SQL</code> <code>PostgreSQL</code> <code>SQLite</code> <code>Docker</code>
-
-**Também uso**
-
-<code>Go</code> <code>Vue 3</code> <code>Python</code> <code>PHP</code> <code>Laravel</code> <code>Electron</code> <code>Chart.js</code> <code>Leaflet</code> <code>Playwright</code> <code>Vitest</code>
+<p align="center"><img src="profile/stack.svg" width="100%" alt="Tecnologias usadas no dia a dia dos projetos e ferramentas complementares" /></p>
 
 <img src="profile/title-formacao.svg" width="100%" alt="Formação" />
 
