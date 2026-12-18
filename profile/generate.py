@@ -273,7 +273,7 @@ def stats_card(data):
     if not data:
         body = (f'<rect x=".5" y=".5" width="{w-1}" height="{h-1}" rx="12" fill="{PANEL}" stroke="{BORDER}"/>'
                 + text(28, 54, "As estatísticas automáticas estão prontas.", 18, TEXT, 700)
-                + text(28, 88, "Adicione METRICS_TOKEN nos Secrets do repositório para liberar os dados.", 14, MUTED))
+                + text(28, 88, "Dados de contribuições e linguagens aparecem após configurar o token do workflow.", 14, MUTED))
         return svg(w, h, body, "Estatísticas do GitHub — aguardando token")
     items = [
         (str(data["contributions"]), "CONTRIBUIÇÕES · 12 MESES", BLUE),
@@ -294,7 +294,7 @@ def languages_card(data):
     parts = [f'<rect x=".5" y=".5" width="{w-1}" height="{h-1}" rx="12" fill="{PANEL}" stroke="{BORDER}"/>']
     parts.append(text(24, 34, "LINGUAGENS NOS REPOSITÓRIOS", 11, PURPLE, 700, family="monospace"))
     if not data or not data["languages"]:
-        parts.append(text(24, 83, "Os dados aparecem aqui depois de configurar METRICS_TOKEN.", 14, MUTED))
+        parts.append(text(24, 83, "Aguardando acesso aos dados de linguagens dos repositórios.", 14, MUTED))
         return svg(w, h, "".join(parts), "Linguagens dos repositórios")
     selected = data["languages"][:8]
     total = sum(item[2] for item in selected)
@@ -318,7 +318,7 @@ def contributions_3d(data):
     parts = [f'<rect x=".5" y=".5" width="{w-1}" height="{h-1}" rx="12" fill="{PANEL}" stroke="{BORDER}"/>']
     parts.append(text(24, 32, "CONTRIBUIÇÕES DIÁRIAS · ÚLTIMOS 12 MESES", 11, BLUE, 700, family="monospace"))
     if not data:
-        parts.append(text(24, 84, "O calendário será preenchido quando METRICS_TOKEN estiver configurado.", 14, MUTED))
+        parts.append(text(24, 84, "O calendário aparece após configurar o acesso à API do GitHub.", 14, MUTED))
         return svg(w, h, "".join(parts), "Calendário de contribuições em 3D")
     days = [(day, count) for week in data["calendar"] for day, count in week]
     maximum = max([count for _, count in days] + [1])
