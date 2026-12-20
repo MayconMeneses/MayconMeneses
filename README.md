@@ -53,13 +53,14 @@
 </p>
 
 <img src="profile/title-contato.svg" width="100%" alt="Contato profissional" />
-<p align="center"><img src="profile/contact-panel.svg" width="100%" alt="Aberto a oportunidades júnior em Backend, Full Stack e Desenvolvimento de Software." /></p>
 
 <div align="center">
 
 <a href="https://www.instagram.com/mm_system_creator/" target="_blank"><img src="https://img.shields.io/badge/INSTAGRAM_COMERCIAL-111827?style=for-the-badge&logo=instagram&logoColor=E879F9" alt="Instagram comercial" /></a>
-<a href="https://www.linkedin.com/in/maycon-meneses/" target="_blank"><img src="https://img.shields.io/badge/LINKEDIN-111827?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/maycon-meneses/" target="_blank"><img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="16" height="16" alt="LinkedIn" align="absmiddle" />&nbsp;<img src="https://img.shields.io/badge/LINKEDIN-111827?style=for-the-badge" alt="LinkedIn" /></a>
 <a href="https://github.com/MayconMeneses" target="_blank"><img src="https://img.shields.io/badge/GITHUB-111827?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub" /></a>
 <a href="https://www.mmsystem.tech/" target="_blank"><img src="https://img.shields.io/badge/PORTFÓLIO-111827?style=for-the-badge&logo=googlechrome&logoColor=4ADE80" alt="Site de portfólio" /></a>
 
 </div>
+
+<p align="center"><img src="profile/contact-panel.svg" width="100%" alt="Aberto a oportunidades júnior em Front-end, Backend, Full Stack e Desenvolvimento de Software." /></p>
