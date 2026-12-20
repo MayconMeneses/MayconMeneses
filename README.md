@@ -57,7 +57,7 @@
 <div align="center">
 
 <a href="https://www.instagram.com/mm_system_creator/" target="_blank"><img src="https://img.shields.io/badge/INSTAGRAM-111827?style=for-the-badge&logo=instagram&logoColor=E879F9" alt="Instagram" /></a>
-<a href="https://www.linkedin.com/in/maycon-meneses/" target="_blank"><img src="profile/linkedin-badge.svg" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/maycon-meneses/" target="_blank"><img src="profile/linkedin-contact.svg" width="112" height="28" alt="LinkedIn" /></a>
 <a href="https://github.com/MayconMeneses" target="_blank"><img src="https://img.shields.io/badge/GITHUB-111827?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub" /></a>
 <a href="https://www.mmsystem.tech/" target="_blank"><img src="https://img.shields.io/badge/PORTFÓLIO-111827?style=for-the-badge&logo=googlechrome&logoColor=4ADE80" alt="Site de portfólio" /></a>
 
